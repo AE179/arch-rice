@@ -1,0 +1,19 @@
+-- user/options.lua
+local opt = vim.opt
+opt.number = true
+opt.relativenumber = true
+opt.cmdheight = 1
+opt.termguicolors = true
+opt.tabstop = 4
+opt.shiftwidth = 4
+opt.expandtab = true
+opt.autoindent = true
+opt.smartindent = true
+opt.swapfile = false
+opt.backup = false
+opt.undodir = os.getenv("HOME") .. "/.vim/undodir"
+opt.undofile = true
+opt.updatetime = 300
+opt.timeoutlen = 500
+opt.signcolumn = "yes"
+opt.mouse = "a"
